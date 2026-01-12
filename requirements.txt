@@ -1,0 +1,47 @@
+
+# Alice Virtual Assistant - Dependencias
+# Fase 2: Núcleo Básico
+
+# Logging avanzado (opcional)
+loguru>=0.7.0
+
+# Automatización de GUI
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+keyboard>=0.13.5
+mouse>=0.7.1
+
+# Procesamiento de imágenes
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Automatización de ventanas (Windows)
+pywinauto>=0.6.8; sys_platform == "win32"
+
+# OCR (opcional)
+pytesseract>=0.3.10
+
+# Análisis multimedia (para fases futuras)
+pytube>=15.0.0
+youtube-dl>=2021.12.17
+
+# Reconocimiento de voz (para fases futuras)
+# openai-whisper>=20231117
+
+# Procesamiento de texto (opcional)
+# spacy>=3.7.0
+
+# Utilidades
+requests>=2.31.0
+aiofiles>=23.2.0
+asyncio-mqtt>=0.16.1
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Desarrollo
+black>=23.7.0
+flake8>=6.0.0
+mypy>=1.5.0

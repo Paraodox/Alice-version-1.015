@@ -1,0 +1,81 @@
+
+{
+  "launcher": {
+    "auto_check_dependencies": true,
+    "auto_download_models": true,
+    "show_system_info": true,
+    "backup_on_exit": false,
+    "max_chat_history": 1000,
+    "colors_enabled": true,
+    "debug_mode": false
+  },
+  "alice_default": {
+    "system": {
+      "max_history": 1000,
+      "auto_save": true,
+      "backup_interval": 3600,
+      "log_level": "INFO"
+    },
+    "memory": {
+      "max_episodic_memories": 10000,
+      "max_semantic_memories": 5000,
+      "cleanup_interval": 86400,
+      "persistence_enabled": true
+    },
+    "nlp_engine": {
+      "language": "es",
+      "confidence_threshold": 0.7,
+      "use_spacy": true,
+      "use_nltk": true
+    },
+    "personality": {
+      "default_archetype": "helpful_assistant",
+      "adaptation_enabled": true,
+      "learning_rate": 0.1
+    },
+    "voice": {
+      "enabled": false,
+      "language": "es-ES",
+      "speed": 1.0
+    },
+    "learning": {
+      "enabled": true,
+      "auto_learn": false,
+      "confidence_threshold": 0.8
+    },
+    "integrations": {
+      "system_monitoring": true,
+      "file_operations": true,
+      "web_search": false
+    }
+  },
+  "paths": {
+    "data_dir": "data",
+    "config_dir": "config",
+    "logs_dir": "logs",
+    "backups_dir": "data/backups",
+    "models_dir": "data/models"
+  },
+  "dependencies": {
+    "required": [
+      "spacy>=3.7.0",
+      "nltk>=3.8.1",
+      "tinydb>=4.8.0",
+      "pandas>=2.0.0",
+      "networkx>=3.1",
+      "psutil>=5.9.0"
+    ],
+    "optional": [
+      "whisper>=1.1.10",
+      "speech_recognition>=3.10.0"
+    ],
+    "spacy_models": [
+      "es_core_news_sm"
+    ],
+    "nltk_data": [
+      "punkt",
+      "stopwords",
+      "vader_lexicon"
+    ]
+  }
+}

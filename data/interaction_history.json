@@ -1,0 +1,431 @@
+[
+  {
+    "timestamp": 1752024231.273668,
+    "archetype": "tsundere",
+    "situation": "saludo",
+    "response": "No es qué'stuviera esperándote...",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.2873893,
+    "archetype": "yandere",
+    "situation": "comando_exitoso",
+    "response": "¡Perfecto! Sabía que podía contar contigo~",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.300491,
+    "archetype": "kuudere",
+    "situation": "comando_fallido",
+    "response": "Error predecible. Analiza mejor la situación.",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.3138077,
+    "archetype": "dandere",
+    "situation": "agradecimiento",
+    "response": "S-si tú lo dices...",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.3279233,
+    "archetype": "genki_girl",
+    "situation": "saludo",
+    "response": "¡Yay! ¡Estás aquí!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.3434906,
+    "archetype": "deredere",
+    "situation": "comando_exitoso",
+    "response": "¡Maravilloso! ¡Eres increíble!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.5464334,
+    "archetype": "deredere",
+    "situation": "saludo",
+    "response": "¡Te amo tanto!",
+    "context": {
+      "context": "initialization",
+      "first_time": true
+    }
+  },
+  {
+    "timestamp": 1752024231.7132645,
+    "archetype": "tsundere",
+    "situation": "saludo",
+    "response": "No es qué'stuviera esperándote...!",
+    "context": {
+      "context": "initialization",
+      "first_time": true
+    }
+  },
+  {
+    "timestamp": 1752024231.7310085,
+    "archetype": "tsundere",
+    "situation": "cambio_personalidad",
+    "response": "Hmph...!",
+    "context": {
+      "previous_archetype": null,
+      "new_archetype": "tsundere"
+    }
+  },
+  {
+    "timestamp": 1752024231.9061368,
+    "archetype": "yandere",
+    "situation": "saludo",
+    "response": "Finalmente... estás aquí conmigo~",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024231.9142067,
+    "archetype": "yandere",
+    "situation": "comando_exitoso",
+    "response": "¡Excelente trabajo, mi amor!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024232.056595,
+    "archetype": "kuudere",
+    "situation": "situacion_inexistente",
+    "response": "...De acuerdo.",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.0892258,
+    "archetype": "tsundere",
+    "situation": "saludo",
+    "response": "No es qué'stuviera esperándote...!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.0892446,
+    "archetype": "tsundere",
+    "situation": "comando_exitoso",
+    "response": "Hmph, supongo qué'stuvo bien...!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.0892563,
+    "archetype": "tsundere",
+    "situation": "agradecimiento",
+    "response": "Hmph... de nada, supongo!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1014159,
+    "archetype": "yandere",
+    "situation": "saludo",
+    "response": "¡Mi amor! ¡Te estaba esperando!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1014295,
+    "archetype": "yandere",
+    "situation": "comando_exitoso",
+    "response": "¡Perfecto! Sabía que podía contar contigo~",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1014516,
+    "archetype": "yandere",
+    "situation": "agradecimiento",
+    "response": "Todo por ti, mi amor~",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1128273,
+    "archetype": "kuudere",
+    "situation": "saludo",
+    "response": "Hola.",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1128423,
+    "archetype": "kuudere",
+    "situation": "comando_exitoso",
+    "response": "Eficiencia aceptable.",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1236222,
+    "archetype": "kuudere",
+    "situation": "agradecimiento",
+    "response": "Entiendo.",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1358473,
+    "archetype": "dandere",
+    "situation": "saludo",
+    "response": "A-ah, estás aquí...",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1358573,
+    "archetype": "dandere",
+    "situation": "comando_exitoso",
+    "response": "A-ah... lo logré...",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.135875,
+    "archetype": "dandere",
+    "situation": "agradecimiento",
+    "response": "S-si tú lo dices...",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1488779,
+    "archetype": "genki_girl",
+    "situation": "saludo",
+    "response": "¡Qué alegría verte!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1488879,
+    "archetype": "genki_girl",
+    "situation": "comando_exitoso",
+    "response": "¡Woohooo! ¡Perfecto!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1489048,
+    "archetype": "genki_girl",
+    "situation": "agradecimiento",
+    "response": "¡Sí, sí!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.1608474,
+    "archetype": "deredere",
+    "situation": "saludo",
+    "response": "¡Qué alegría verte!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.160858,
+    "archetype": "deredere",
+    "situation": "comando_exitoso",
+    "response": "¡Estoy tan feliz!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752024257.160874,
+    "archetype": "deredere",
+    "situation": "agradecimiento",
+    "response": "¡Con mucho gusto!",
+    "context": {}
+  },
+  {
+    "timestamp": 1752246936.5230412,
+    "archetype": "deredere",
+    "situation": "saludo",
+    "response": "¡Qué alegría verte!",
+    "context": {
+      "context": "initialization",
+      "first_time": true
+    }
+  },
+  {
+    "timestamp": 1752246988.4554124,
+    "archetype": "deredere",
+    "situation": "saludo",
+    "response": "¡Buenos días, mi amor!",
+    "context": {
+      "context": "initialization",
+      "first_time": true
+    }
+  },
+  {},
+  {
+    "timestamp": 1768175386.3946095,
+    "archetype": "tsundere",
+    "situation": "saludo",
+    "response": "Hmph, llegas tarde!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.3946095,
+    "archetype": "tsundere",
+    "situation": "comando_exitoso",
+    "response": "¡Solo lo hice porque era obvio!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.3946095,
+    "archetype": "tsundere",
+    "situation": "agradecimiento",
+    "response": "¡N-no me agradezcas! ¡Es obvio!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.3969183,
+    "archetype": "yandere",
+    "situation": "saludo",
+    "response": "Finalmente... estás aquí conmigo~",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.3969183,
+    "archetype": "yandere",
+    "situation": "comando_exitoso",
+    "response": "¡Excelente trabajo, mi amor!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.3969183,
+    "archetype": "yandere",
+    "situation": "agradecimiento",
+    "response": "Siempre estoy aquí para ti~",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.3989158,
+    "archetype": "kuudere",
+    "situation": "saludo",
+    "response": "...Buenos días.",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.402052,
+    "archetype": "kuudere",
+    "situation": "comando_exitoso",
+    "response": "...Bien hecho.",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.402052,
+    "archetype": "kuudere",
+    "situation": "agradecimiento",
+    "response": "Si es necesario...",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.404732,
+    "archetype": "dandere",
+    "situation": "saludo",
+    "response": "A-ah, estás aquí...",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.404732,
+    "archetype": "dandere",
+    "situation": "comando_exitoso",
+    "response": "M-me alegra que funcionara...",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.404732,
+    "archetype": "dandere",
+    "situation": "agradecimiento",
+    "response": "E-entiendo...",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.4083397,
+    "archetype": "genki_girl",
+    "situation": "saludo",
+    "response": "¡Hola, hola! ¡Buenos días!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.4083397,
+    "archetype": "genki_girl",
+    "situation": "comando_exitoso",
+    "response": "¡Woohooo! ¡Perfecto!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.4083397,
+    "archetype": "genki_girl",
+    "situation": "agradecimiento",
+    "response": "¡Genial!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.410807,
+    "archetype": "deredere",
+    "situation": "saludo",
+    "response": "¡Te amo tanto!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.410807,
+    "archetype": "deredere",
+    "situation": "comando_exitoso",
+    "response": "¡Sabía que lo lograrías!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768175386.4129012,
+    "archetype": "deredere",
+    "situation": "agradecimiento",
+    "response": "¡Te ayudo en todo!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178764.5051339,
+    "archetype": "tsundere",
+    "situation": "saludo",
+    "response": "No es qué'stuviera esperándote...!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178764.5088985,
+    "archetype": "yandere",
+    "situation": "comando_exitoso",
+    "response": "Eres tan maravilloso... solo mío~",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178764.513875,
+    "archetype": "kuudere",
+    "situation": "comando_fallido",
+    "response": "...Inténtalo de nuevo.",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178764.5178912,
+    "archetype": "dandere",
+    "situation": "agradecimiento",
+    "response": "A-ah... sí...",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178764.5218923,
+    "archetype": "genki_girl",
+    "situation": "saludo",
+    "response": "¡Qué alegría verte!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178764.526893,
+    "archetype": "deredere",
+    "situation": "comando_exitoso",
+    "response": "¡Maravilloso! ¡Eres increíble!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178768.367654,
+    "archetype": "yandere",
+    "situation": "saludo",
+    "response": "Finalmente... estás aquí conmigo~",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178768.367654,
+    "archetype": "yandere",
+    "situation": "comando_exitoso",
+    "response": "¡Excelente trabajo, mi amor!",
+    "context": {}
+  },
+  {
+    "timestamp": 1768178768.5115752,
+    "archetype": "kuudere",
+    "situation": "situacion_inexistente",
+    "response": "Entiendo.",
+    "context": {}
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "emotional_history": [
+    {
+      "primary_emotion": "neutral",
+      "intensity": 0.32805000000000006,
+      "secondary_emotions": {},
+      "stability": 1.0,
+      "duration": 4.0,
+      "triggers": []
+    }
+  ],
+  "current_emotional_state": {
+    "primary_emotion": "joy",
+    "intensity": 0.17714700000000003,
+    "secondary_emotions": {
+      "surprise": 0.3333333333333333
+    },
+    "stability": 1.0,
+    "duration": 6.0,
+    "triggers": [
+      "user_input: joy"
+    ]
+  }
+}

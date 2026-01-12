@@ -1,0 +1,57 @@
+{
+  "timestamp": 1768178768.6094754,
+  "total_tests": 10,
+  "passed_tests": 9,
+  "results": [
+    {
+      "test": "Inicialización del PersonalityManager",
+      "passed": true,
+      "timestamp": 1768178764.3615286
+    },
+    {
+      "test": "Carga de arquetipos base",
+      "passed": true,
+      "timestamp": 1768178764.411086
+    },
+    {
+      "test": "Cambio de arquetipos",
+      "passed": true,
+      "timestamp": 1768178764.4611511
+    },
+    {
+      "test": "Generación de respuestas",
+      "passed": true,
+      "timestamp": 1768178764.5349972
+    },
+    {
+      "test": "Sistema de aprendizaje",
+      "passed": true,
+      "timestamp": 1768178764.5843236
+    },
+    {
+      "test": "Integración con AliceCore",
+      "passed": false,
+      "timestamp": 1768178766.929909
+    },
+    {
+      "test": "Comandos de personalidad en NLP",
+      "passed": true,
+      "timestamp": 1768178768.3626447
+    },
+    {
+      "test": "Persistencia de datos",
+      "passed": true,
+      "timestamp": 1768178768.4185088
+    },
+    {
+      "test": "Estadísticas de personalidad",
+      "passed": true,
+      "timestamp": 1768178768.47184
+    },
+    {
+      "test": "Manejo de errores",
+      "passed": true,
+      "timestamp": 1768178768.5201995
+    }
+  ]
+}

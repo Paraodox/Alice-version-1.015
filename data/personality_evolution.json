@@ -1,0 +1,15 @@
+{
+  "deredere": {
+    "archetype": "deredere",
+    "trait_changes": {
+      "flexibility": 0.1,
+      "empathy": 0.05,
+      "sociability": 0.05,
+      "warmth": 0.03,
+      "positivity": 0.05
+    },
+    "adaptation_score": 0.5,
+    "interaction_count": 10,
+    "last_evolution": 1752246990.009902
+  }
+}

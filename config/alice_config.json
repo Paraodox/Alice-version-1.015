@@ -1,0 +1,93 @@
+
+{
+  "system": {
+    "name": "Alice",
+    "version": "1.0.0",
+    "max_history": 1000,
+    "auto_save": true,
+    "save_interval": 300
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/alice.log",
+    "max_file_size": 10485760,
+    "backup_count": 5,
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  },
+  "voice": {
+    "enabled": true,
+    "model": "base",
+    "language": "es",
+    "confidence_threshold": 0.7,
+    "wake_word": "alice",
+    "continuous_listening": false
+  },
+  "nlp": {
+    "language": "es",
+    "confidence_threshold": 0.7,
+    "max_context_length": 1000,
+    "enable_learning": true
+  },
+  "computer": {
+    "screenshot_interval": 0.5,
+    "click_delay": 0.1,
+    "type_delay": 0.05,
+    "safe_mode": true,
+    "auto_screenshot": false
+  },
+  "multimedia": {
+    "download_path": "data/downloads",
+    "whisper_model": "base",
+    "max_video_duration": 3600,
+    "auto_transcribe": true,
+    "keep_downloads": true
+  },
+  "games": {
+    "mode": "low_resource",
+    "capture_interval": 1.0,
+    "ocr_enabled": true,
+    "auto_detect_games": false,
+    "save_screenshots": false
+  },
+  "unity": {
+    "host": "localhost",
+    "port": 12345,
+    "buffer_size": 4096,
+    "heartbeat_interval": 5.0,
+    "auto_reconnect": true,
+    "connection_timeout": 10.0
+  },
+  "personality": {
+    "default_archetype": "deredere",
+    "learning_enabled": true,
+    "adaptation_rate": 0.1,
+    "max_history": 1000,
+    "auto_adapt": true,
+    "response_variation": true,
+    "expression_intensity": 0.8,
+    "allow_archetype_switching": true,
+    "save_interactions": true
+  },
+  "paths": {
+    "data": "data",
+    "logs": "logs",
+    "models": "models",
+    "downloads": "data/downloads",
+    "screenshots": "data/screenshots",
+    "configs": "config",
+    "personality_data": "data/personality_data.json",
+    "interaction_history": "data/interaction_history.json"
+  },
+  "performance": {
+    "max_cpu_usage": 80,
+    "max_memory_usage": 1024,
+    "enable_monitoring": true,
+    "optimization_mode": "balanced"
+  },
+  "security": {
+    "enable_safe_mode": true,
+    "allowed_file_types": [".txt", ".json", ".yaml", ".yml", ".log"],
+    "blocked_commands": ["rm", "del", "format", "shutdown"],
+    "max_file_size": 104857600
+  }
+}

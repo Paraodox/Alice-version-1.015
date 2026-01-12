@@ -1,0 +1,21 @@
+{
+  "cambiar personalidad a tsundere": {
+    "count": 1,
+    "success_rate": 1.0,
+    "last_used": 1752024231.7156956,
+    "source": "text"
+  },
+  "mostrar arquetipos": {
+    "count": 1,
+    "success_rate": 1.0,
+    "last_used": 1752024231.7440052,
+    "source": "text"
+  },
+  "363695860238527896": {
+    "input_pattern": "me gusta hablar contigo",
+    "response_type": "unknown",
+    "personality": "Deredere",
+    "success_score": 0.7999999999999999,
+    "timestamp": 1752371633.5894723
+  }
+}
